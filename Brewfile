@@ -6,6 +6,7 @@ cask "rectangle"
 cask "keepingyouawake"
 cask "visual-studio-code"
 cask "docker-desktop"
+cask "scroll-reverser"
 
 # CLI
 brew "fzf"
